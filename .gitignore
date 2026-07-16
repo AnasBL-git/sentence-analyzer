@@ -1,0 +1,16 @@
+# Environment variables / secrets
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Streamlit
+.streamlit/
+
+# OS/editor junk
+.DS_Store
+.vscode/
+.idea/
